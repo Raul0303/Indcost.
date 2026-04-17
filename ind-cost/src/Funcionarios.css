@@ -1,0 +1,529 @@
+.funcionarios-page {
+
+    display: flex;
+
+    gap: 25px;
+
+    padding: 30px;
+
+    background-color: var(--bg-body);
+
+    min-height: calc(100vh - 70px);
+
+    align-items: flex-start;
+
+}
+
+
+
+.funcionarios-page .panel-left {
+
+    width: 320px;
+
+    background: var(--bg-card);
+
+    border-radius: var(--radius-lg);
+
+    padding: 24px;
+
+    box-shadow: var(--shadow-soft);
+
+    border: 1px solid var(--border-color);
+
+    position: sticky;
+
+    top: 100px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+}
+
+
+
+.funcionarios-page .panel-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color: var(--text-main);
+
+    font-weight: 700;
+
+}
+
+
+
+.funcionarios-page .search-box {
+
+    position: relative;
+
+    width: 100%;
+
+}
+
+
+
+.funcionarios-page .search-box input {
+
+    width: 100%;
+
+    padding: 12px 15px 12px 40px;
+
+    border-radius: var(--radius-md);
+
+    border: 1px solid var(--border-color);
+
+    background: var(--bg-body);
+
+    color: var(--text-main);
+
+    transition: var(--transition);
+
+}
+
+
+
+.funcionarios-page .search-box i {
+
+    position: absolute;
+
+    left: 15px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: var(--text-muted);
+
+}
+
+
+
+.funcionarios-page .employee-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px;
+
+    border-radius: var(--radius-md);
+
+    cursor: pointer;
+
+    transition: var(--transition);
+
+    border: 1px solid transparent;
+
+}
+
+
+
+.funcionarios-page .employee-item:hover {
+
+    background: var(--bg-body);
+
+    transform: translateX(5px);
+
+}
+
+
+
+.funcionarios-page .employee-item.active {
+
+    background: var(--bg-body);
+
+    border-color: var(--primary-blue-light);
+
+}
+
+
+
+
+
+.funcionarios-page .panel-right {
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+}
+
+
+
+
+
+.funcionarios-page .employee-detail-header {
+
+    background: var(--bg-card);
+
+    border-radius: var(--radius-lg);
+
+    padding: 30px;
+
+    box-shadow: var(--shadow-soft);
+
+    border: 1px solid var(--border-color);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+
+.funcionarios-page .employee-main-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+
+.funcionarios-page .avatar-lg {
+
+    width: 110px !important;
+
+    height: 110px !important;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 4px solid var(--bg-body);
+
+    box-shadow: var(--shadow-soft);
+
+}
+
+
+
+.funcionarios-page .info-text h1 {
+
+    font-size: 1.8rem;
+
+    color: var(--text-main);
+
+    font-weight: 800;
+
+    margin-bottom: 4px;
+
+}
+
+
+
+.funcionarios-page .badge-status {
+
+    display: inline-block;
+
+    padding: 6px 16px;
+
+    border-radius: 20px;
+
+    font-size: 0.75rem;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    margin-top: 8px;
+
+    letter-spacing: 0.5px;
+
+}
+
+.funcionarios-page .badge-status.status-active {
+
+    background: rgba(5, 205, 153, 0.1);
+    /* Verde claro */
+
+    color: #05CD99;
+
+}
+
+
+
+.funcionarios-page .badge-status.status-away {
+
+    background: rgba(255, 184, 0, 0.1);
+    /* Amarelo/Dourado claro */
+
+    color: #FFB800;
+    /* Cor amarela quando AFASTADO */
+
+}
+
+/* GRID DE DETALHES */
+
+.funcionarios-page .details-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+
+
+.funcionarios-page .detail-card {
+
+    background: var(--bg-card);
+
+    border-radius: var(--radius-lg);
+
+    padding: 24px;
+
+    box-shadow: var(--shadow-soft);
+
+    border: 1px solid var(--border-color);
+
+    transition: var(--transition);
+
+}
+
+
+
+.funcionarios-page .detail-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+
+.funcionarios-page .card-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 1.1rem;
+
+    font-weight: 700;
+
+    color: var(--text-main);
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.funcionarios-page .card-title i {
+
+    color: var(--primary-blue-light);
+
+}
+
+
+
+
+
+.funcionarios-page .data-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid var(--border-color);
+
+}
+
+
+
+.funcionarios-page .data-row:last-child {
+
+    border-bottom: none;
+
+}
+
+
+
+.funcionarios-page .label {
+
+    color: var(--text-muted);
+
+    font-weight: 500;
+
+    font-size: 0.9rem;
+
+}
+
+
+
+.funcionarios-page .value {
+
+    color: var(--text-main);
+
+    font-weight: 600;
+
+    font-size: 0.9rem;
+
+}
+
+
+
+
+
+.funcionarios-page .actions-container {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 10px;
+
+}
+
+
+
+.funcionarios-page .btn-action {
+
+    width: 160px;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: var(--radius-md);
+
+    border: 1px solid var(--border-color);
+
+    background: var(--bg-card);
+
+    color: var(--text-main);
+
+    font-weight: 600;
+
+    font-size: 0.85rem;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+
+    white-space: nowrap;
+    /* Impede o texto de quebrar linha */
+
+}
+
+
+
+.funcionarios-page .btn-action:hover {
+
+    background: var(--primary-blue-light);
+
+    color: white;
+
+    border-color: var(--primary-blue-light);
+
+}
+
+
+
+.funcionarios-page .btn-danger {
+
+    color: var(--danger);
+
+    background: var(--danger-bg);
+
+}
+
+
+
+.funcionarios-page .btn-danger:hover {
+
+    background: var(--danger);
+
+    color: white;
+
+}
+
+
+
+
+
+.funcionarios-page .efficiency-badge {
+
+    position: relative;
+
+    width: 100px;
+
+    height: 100px;
+
+}
+
+.employee-main-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+
+
+.avatar-lg {
+
+    width: 120px;
+
+    height: 120px;
+
+    border-radius: 50%;
+    /* Deixa redonda */
+
+    object-fit: cover;
+    /* Importante: não distorce a foto */
+
+    border: 3px solid var(--primary-blue);
+
+    flex-shrink: 0;
+    /* Impede que a imagem amasse */
+
+}
+
+
+
+/* Para a lista da esquerda */
+
+.avatar-sm {
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
